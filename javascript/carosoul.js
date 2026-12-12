@@ -33,6 +33,8 @@
             showSlide(currentIndex - 1);
         }
 
+        // Only pages that have a carousel (the home page) need the rest of this file
+        if (document.querySelector('.carousel')) {
         // Initialize auto-slide
         autoSlideInterval = setInterval(nextSlide, 5000);
 
@@ -64,3 +66,4 @@
                 prevSlide();
             }
         });
+        }

@@ -219,6 +219,7 @@ document.getElementById("footer").innerHTML = `
     <footer>
         <p>
             <a href="${basePath}/privacy.html" style="color: #d4e1f7;">Notice of Privacy Practices</a> |
+            <a href="${basePath}/website-privacy.html" style="color: #d4e1f7;">Website Privacy</a> |
             <a href="${basePath}/client-rights.html" style="color: #d4e1f7;">Client Rights &amp; Grievances</a> |
             <a href="${basePath}/nondiscrimination.html" style="color: #d4e1f7;">Nondiscrimination &amp; Free Language Help</a> |
             <a href="${basePath}/public_notice_joint_commission.html" style="color: #d4e1f7;">Report a Safety Concern</a> |

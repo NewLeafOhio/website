@@ -3,7 +3,7 @@
   // Function to highlight the selected item
   function highlightItem(id) {
     // Remove highlight from all sections
-    const sections = document.querySelectorAll('full_width_section');
+    const sections = document.querySelectorAll('.full_width_section');
     sections.forEach(section => {
       section.classList.remove('highlighted');
     });
@@ -16,11 +16,13 @@
   // Smooth scrolling when clicking on anchor links
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
+      const targetId = this.getAttribute('href').slice(1); // Remove '#' from href
+      const target = targetId && document.getElementById(targetId);
+      if (!target) { return; } // a plain "#" link (like the map link) has its own click handler
       e.preventDefault();
 
-      const targetId = this.getAttribute('href').slice(1); // Remove '#' from href
-      document.getElementById(targetId).scrollIntoView({
-        Behavior : 'smooth'
+      target.scrollIntoView({
+        behavior : 'smooth'
       });
 
       highlightItem(targetId);
