@@ -97,19 +97,19 @@ document.getElementById("header").innerHTML = `
             </a>
         </div>
         <div class="nav">
-            <div style="height:0px; padding:20px;">
+            <div style="height:0px; padding:20px 8px;">
                 <a href="${basePath}/index.html#Services">Services</a>
             </div>
-            <div style="height:0px; padding:20px;">
-                <a href="${basePath}/Resources.html#Resources">Resources</a>
-            </div>
-            <div style="height:0px; padding:20px;">
+            <div style="height:0px; padding:20px 8px;">
                 <a href="${basePath}/recovery-houses.html">Recovery Houses</a>
             </div>
-            <div style="height:0px; padding:20px;">
+            <div style="height:0px; padding:20px 8px;">
+                <a href="${basePath}/meetings.html">AA/NA Meetings</a>
+            </div>
+            <div style="height:0px; padding:20px 8px;">
                 <a href="${basePath}/find-help.html">Find Help</a>
             </div>
-            <div style="height:0px; padding:20px;">
+            <div style="height:0px; padding:20px 8px;">
                 <a href="${basePath}/get-started.html" style="font-weight:bold;">Get Started</a>
             </div>
         </div>
@@ -217,6 +217,16 @@ document.getElementById("header").innerHTML = `
 // Insert footer content with dynamic basePath
 document.getElementById("footer").innerHTML = `
     <footer>
-        <p>&copy; ${new Date().getFullYear()} New Leaf Behavioral Health. All rights reserved. | <a href="${basePath}/public_notice_joint_commission.html" style="color: #d4e1f7;">Joint Commission</a> | New Leaf serves all patients equally, regardless of race, gender, sexual orientation, or religion.</p>
+        <p>
+            <a href="${basePath}/privacy.html" style="color: #d4e1f7;">Notice of Privacy Practices</a> |
+            <a href="${basePath}/client-rights.html" style="color: #d4e1f7;">Client Rights &amp; Grievances</a> |
+            <a href="${basePath}/nondiscrimination.html" style="color: #d4e1f7;">Nondiscrimination &amp; Free Language Help</a> |
+            <a href="${basePath}/public_notice_joint_commission.html" style="color: #d4e1f7;">Report a Safety Concern</a> |
+            <a href="${basePath}/meetings.html" style="color: #d4e1f7;">AA &amp; NA Meetings</a> |
+            <a href="${basePath}/find-help.html" style="color: #d4e1f7;">Find Help</a> |
+            <a href="${basePath}/Resources.html" style="color: #d4e1f7;">Resources</a>
+        </p>
+        <p>New Leaf Behavioral Health complies with applicable federal civil rights laws and does not discriminate on the basis of race, color, national origin, age, disability, or sex. Free language help and accessibility aids are available: call <a href="tel:216-770-8911" style="color: #d4e1f7;">(216) 770-8911</a>.</p>
+        <p>New Leaf Behavioral Health, 10055 Sweet Valley Drive, Unit 1, Valley View, OH 44125 · <a href="tel:216-770-8911" style="color: #d4e1f7;">(216) 770-8911</a> · &copy; ${new Date().getFullYear()} New Leaf Behavioral Health. All rights reserved.</p>
     </footer>
 `;

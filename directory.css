@@ -187,3 +187,7 @@ details.faq p { margin: 8px 0 0; }
     display: none;
   }
 }
+
+/* 12-12: long headings wrap on phones */
+.full_width_section h1 { overflow-wrap: break-word; hyphens: auto; }
+@media (max-width: 480px) { .full_width_section h1 { font-size: 1.9em; } }
