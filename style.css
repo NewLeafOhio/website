@@ -571,3 +571,14 @@ footer {
 .carousel-control:hover {
     background-color: rgba(0, 0, 0, 0.8);
 }
+
+/* Laptop widths: keep every menu button on screen ("Get Started" was cut off on the right between 1181 and about 1340px) */
+@media (min-width: 1181px) and (max-width: 1600px) {
+  .nav > div {
+    padding: 20px 6px !important; /* the spacing is set inline in header_footer.js */
+  }
+  .nav a {
+    padding: 0.6em 0.8em;
+    font-size: 0.95rem;
+  }
+}
